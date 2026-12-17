@@ -10,7 +10,7 @@ I'm an undergraduate in IoT Engineering at Hohai University (2024 – 2028). I w
 
 **[NIXL](https://github.com/ai-dynamo/nixl)** | NVIDIA's data transfer library for inference
 
-- Split the POSIX backend's single locked I/O queue into several. 4 KiB direct reads at 16 threads went from 0.36 to 1.64 GB/s on one NVMe drive. ([#2945](https://github.com/ai-dynamo/nixl/pull/2945), in review)
+- Split the POSIX backend's single locked I/O queue into several. In a lock-contention benchmark (16 threads, each re-reading one 4 KiB block with direct I/O), throughput went from 0.36 to 1.64 GB/s. ([#2945](https://github.com/ai-dynamo/nixl/pull/2945), in review)
 
 ### Projects
 
