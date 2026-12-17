@@ -14,6 +14,6 @@ I'm an undergraduate in IoT Engineering at Hohai University (2024 – 2028). I w
 
 ### Projects
 
-- **[SLOServe](https://github.com/stars-spark/SLOServe)**: admission and scheduling in front of a real vLLM server, measured on one GPU. Capping long outputs cut mean queue wait from 2.78 s to 0.26 s, at the cost of 36% token throughput. Negative results are written up too.
+- **[SLOServe](https://github.com/stars-spark/SLOServe)**: admission and scheduling in front of a real vLLM server, measured on one GPU. Capping long outputs cut mean queue wait from 2.78 s to 0.26 s, at the cost of 36% token throughput. 
 - **[steel-ball-yolo-edge-benchmark](https://github.com/stars-spark/steel-ball-yolo-edge-benchmark)**: a detector taken from labeling to an edge NPU, 46.5 FPS on MaixCAM2 including capture and display.
 - **[chinese-offensive-detection](https://github.com/stars-spark/chinese-offensive-detection)**: nine classifiers compared on Chinese offensive-language data, with tests on disguised words and anti-discrimination comments.
