@@ -12,6 +12,10 @@ I'm an undergraduate in IoT Engineering at Hohai University (2024 – 2028). I w
 
 - Split the POSIX backend's single locked I/O queue into several. In a lock-contention benchmark (16 threads, each re-reading one 4 KiB block with direct I/O), throughput went from 0.36 to 1.64 GB/s. ([#2945](https://github.com/ai-dynamo/nixl/pull/2945), in review)
 
+**[UCX](https://github.com/openucx/ucx)** | communication framework used by NIXL and Open MPI
+
+- When the module that reports GPU allocations fails to load, the memory-type cache now turns itself off and UCX asks the driver instead. Before, GPU buffers were taken for host memory and a send could crash. ([#12673](https://github.com/openucx/ucx/pull/12673), in review)
+
 ### Projects
 
 - **[SLOServe](https://github.com/stars-spark/SLOServe)**: admission and scheduling in front of a real vLLM server, measured on one GPU. Capping long outputs cut mean queue wait from 2.78 s to 0.26 s, at the cost of 36% token throughput. 
